@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dyakuyemo/
+Disallow: /send.php
+
+Sitemap: https://drive7.com.ua/sitemap.xml

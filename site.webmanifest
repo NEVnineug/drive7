@@ -1,0 +1,10 @@
+{
+  "name": "Автошкола «Драйв + 7»",
+  "short_name": "Драйв + 7",
+  "lang": "uk",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#151514",
+  "icons": [{ "src": "assets/img/favicon-192.png", "sizes": "192x192", "type": "image/png" }]
+}
