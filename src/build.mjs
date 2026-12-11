@@ -445,7 +445,8 @@ add({
 add({
   path: "404.html",
   file: "404.html",
-  base: "/",
+  base: "",
+  dynamicBase: true,
   noindex: true,
   title: "Сторінку не знайдено — Автошкола «Драйв + 7»",
   description: "Сторінку не знайдено.",

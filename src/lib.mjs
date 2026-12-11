@@ -335,6 +335,7 @@ export function layout(page) {
 <html lang="uk">
 <head>
 <meta charset="utf-8">
+${page.dynamicBase ? `<script>document.write('<base href="' + (location.pathname.indexOf('/drive7/') === 0 ? '/drive7/' : '/') + '">')</script>` : ""}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
